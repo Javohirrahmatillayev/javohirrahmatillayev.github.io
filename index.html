@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Javohir Rahmatillayev</title>
+<meta name="description" content="Junior Python backend developer. Django, Django REST Framework, aiogram, PostgreSQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--field:light-dark(#e23a26,#5e130c);--on:#fff;
+--bg:light-dark(#fff,#1a0d0b);--ink:light-dark(#21110e,#fbeeea);--soft:light-dark(#6a4f49,#cfb3ac);
+--line:light-dark(#ecd9d4,#432621);--pop:#ffd23f;--label:light-dark(#fff,#2a1512)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1,h2{line-height:1.05;letter-spacing:-.015em;font-weight:800}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,4vw,40px)}h3{font-size:24px;line-height:1.15}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.top{background:var(--field);color:var(--on)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:clamp(28px,4vw,56px)}
+nav a{color:inherit;font-weight:600;padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{font-size:19px;margin-top:18px;max-width:34em}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;font-weight:700;text-decoration:none;background:var(--pop);color:#21110e;border-radius:4px}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+/* the shipping label */
+.label{background:var(--label);color:var(--ink);border-radius:6px;padding:22px;box-shadow:14px 14px 0 rgba(0,0,0,.2)}
+.label header{display:flex;justify-content:space-between;gap:16px;align-items:start;padding-bottom:14px;border-bottom:3px solid var(--ink)}
+.label header b{font-size:21px;line-height:1.15;display:block}
+.label small{color:var(--soft);font-size:14px}
+.bars{flex:none;width:92px;height:44px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 9px,transparent 9px 11px,var(--ink) 11px 12px,transparent 12px 16px)}
+.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 0}
+.f label{font-size:14px;color:var(--soft)}
+.f input{width:100%;min-height:44px;margin-top:2px;padding:0 10px;font:600 16px Archivo,Arial,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:4px}
+.sum{display:grid;grid-template-columns:1.25fr 1.1fr .8fr;gap:12px;border-top:3px solid var(--ink);padding-top:14px}
+.sum dt{font-size:14px;color:var(--soft)}.sum dd{font-size:clamp(18px,2.2vw,24px);font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:16px 0 12px}
+.flow button{min-height:44px;padding:0 2px;border:0;border-top:6px solid var(--line);background:none;color:var(--soft);font:600 13px Archivo,Arial,sans-serif;font-stretch:80%;cursor:pointer}
+.flow .on{border-color:var(--field);color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .flow .on{border-color:var(--pop)}}
+.track{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.track button{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:4px;background:none;color:inherit;font:700 15px Archivo,Arial,sans-serif;cursor:pointer}
+.track span{flex:1 1 200px;font-size:14px;color:var(--soft)}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+/* projects */
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px clamp(24px,5vw,72px);padding:32px 0;border-top:1px solid var(--line)}
+.job:first-of-type{margin-top:32px}
+.job p{max-width:62ch}.job ul{margin-top:12px;padding-left:18px;max-width:62ch}.job li{margin-top:6px}
+.stack{color:var(--soft);margin-top:8px}
+.by{margin-top:8px;font-weight:600}
+.job a{display:inline-block;font-weight:700;padding:10px 0}
+.skills{background:var(--pop);color:#21110e}
+.skills dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.skills dt{font-weight:800;font-size:20px}.skills dd{margin-top:4px}
+.end{background:var(--field);color:var(--on)}.end p{margin-top:14px;font-size:19px;max-width:36em}
+@media(max-width:860px){.hero,.job{grid-template-columns:minmax(0,1fr)}.skills dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.label{padding:16px;box-shadow:8px 8px 0 rgba(0,0,0,.2)}.f{grid-template-columns:repeat(2,minmax(0,1fr))}.sum{grid-template-columns:1fr 1fr}.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="band top"><div class="in">
+  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <main class="hero">
+    <div>
+      <h1>Javohir Rahmatillayev</h1>
+      <p>Junior Python backend developer. I build Django web apps, REST APIs and Telegram bots.</p>
+      <p>The label shows how my import bot prices an order. Change a number and the cost, profit and margin follow.</p>
+      <div class="go"><a class="btn" href="#projects">See projects</a><a class="btn alt" href="https://github.com/Javohirrahmatillayev">GitHub</a></div>
+    </div>
+    <section class="label" aria-label="Order calculator demo">
+      <header><div><b>Import order</b><small>Sample figures, in so'm unless marked ¥</small></div><div class="bars" aria-hidden="true"></div></header>
+      <div class="f" id="form">
+        <label for="price">Price, ¥<input id="price" type="number" inputmode="decimal" min="0" step="0.01" value="128.50"></label>
+        <label for="qty">Quantity<input id="qty" type="number" inputmode="numeric" min="1" step="1" value="2"></label>
+        <label for="rate">Rate per ¥<input id="rate" type="number" inputmode="decimal" min="0" value="1700"></label>
+        <label for="kg">Weight, kg<input id="kg" type="number" inputmode="decimal" min="0" step="0.1" value="1.2"></label>
+        <label for="cargo">Cargo per kg<input id="cargo" type="number" inputmode="decimal" min="0" value="75000"></label>
+        <label for="sell">Sell price<input id="sell" type="number" inputmode="decimal" min="0" value="690000"></label>
+      </div>
+      <dl class="sum" aria-live="polite">
+        <div><dt>Cost</dt><dd id="cost">526 900</dd></div>
+        <div><dt>Profit</dt><dd id="profit">163 100</dd></div>
+        <div><dt>Margin</dt><dd id="margin">23.64%</dd></div>
+      </dl>
+      <div class="flow" id="flow" role="group" aria-label="Order status"></div>
+      <div class="track"><button id="track" type="button">Add tracking number</button><span id="note" aria-live="polite">Moves an order forward to shipped, never backward.</span></div>
+    </section>
+  </main>
+</div></div>
+
+<section class="band" id="projects"><div class="in">
+  <h2>Projects</h2>
+
+  <article class="job">
+    <div><h3>Edukate</h3><p class="stack">Python, Django 6, PostgreSQL, django-allauth, Docker Compose</p><p class="by">Written by me. Fixes and tests added later with Claude Code.</p></div>
+    <div>
+      <p>An online course site with a catalogue by subject, course pages, teachers and a contact form.</p>
+      <ul>
+        <li>Each course has modules that hold text, video, images and files.</li>
+        <li>Login by email through a custom user model, with social login through django-allauth.</li>
+        <li>Content is managed in a customised Django admin.</li>
+      </ul>
+      <a href="https://github.com/Javohirrahmatillayev/edukate_project">Edukate code</a>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>Online shop</h3><p class="stack">Python, Django 5, PostgreSQL, django-import-export</p><p class="by">Written by me. Fixes and tests added later with Claude Code.</p></div>
+    <div>
+      <p>A shop with search, price sorting, orders, reviews and an interface in Uzbek, English and Russian.</p>
+      <ul>
+        <li>Login by phone number through a custom authentication backend.</li>
+        <li>Only people who bought a product can review it, and only admins manage the catalogue.</li>
+        <li>Orders lock the product row, so the last item cannot be sold twice.</li>
+      </ul>
+      <a href="https://github.com/Javohirrahmatillayev/shop_hoeworkk">Online shop code</a>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>Cargo tracker</h3><p class="stack">Python, Telethon, aiohttp, SQLite, Docker, Railway, pytest</p><p class="by">Built with AI coding tools. Live since December 2026.</p></div>
+    <div>
+      <p>A Telegram bot and Mini App that follows parcels from China. It reads the cargo company's messages, matches each tracking number to an item and shows who owes what.</p>
+      <ul>
+        <li>Friends join with a one-time link and see only their own items. The server enforces this, not the page.</li>
+        <li>Every Mini App request is checked against Telegram's signature.</li>
+        <li>People get a message when their parcel moves, and the database is backed up daily.</li>
+        <li>50 passing tests cover parsing, debts, access rules and backups.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>Texnomart API</h3><p class="stack">Python, Django REST Framework, JWT, SQLite</p><p class="by">Built with AI coding tools.</p></div>
+    <div>
+      <p>A REST API for an electronics shop with categories, products, images, orders and comments.</p>
+      <ul>
+        <li>The server sets the price and status of an order, and takes the items from stock in one transaction.</li>
+        <li>Users see only their own orders, and only the author or an admin can change a comment.</li>
+        <li>10 passing tests cover orders, stock and permissions.</li>
+      </ul>
+      <a href="https://github.com/Javohirrahmatillayev/exam8_texnoapi">Texnomart code</a>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>Import ledger bot</h3><p class="stack">Python, aiogram 3, async SQLAlchemy 2, PostgreSQL, Alembic, pytest</p><p class="by">Built with AI coding tools.</p></div>
+    <div>
+      <p>A private Telegram bot for recording goods ordered from China and resold to clients. In progress: ordering, editing and settings work; client list, debts and monthly reports are next.</p>
+      <ul>
+        <li>Weight, cargo and sell price arrive weeks after the order, so every field can be filled in or changed later.</li>
+        <li>All money uses Decimal, and each order keeps its own exchange rate.</li>
+        <li>97 passing tests cover calculations, input parsing, formatting and status rules.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>LuxStore</h3><p class="stack">Django 6, PostgreSQL in production settings, Stripe, Bootstrap 5</p><p class="by">Built with AI coding tools.</p></div>
+    <div>
+      <p>A server-rendered online store with a catalogue, search, session cart, wishlist, reviews, checkout and order history.</p>
+      <ul>
+        <li>An order is marked paid only after the server checks the payment with Stripe.</li>
+        <li>Stock is reserved with the order and returned if it is cancelled.</li>
+        <li>18 passing tests cover the cart, orders and payments.</li>
+      </ul>
+      <a href="https://github.com/Javohirrahmatillayev/onlinestoree">LuxStore code</a>
+    </div>
+  </article>
+
+  <article class="job">
+    <div><h3>Bunker game bot</h3><p class="stack">Python, aiogram 3, asyncio, SQLite</p><p class="by">Built with AI coding tools.</p></div>
+    <div>
+      <p>An Uzbek-language Telegram bot that runs the party game Bunker in a group chat.</p>
+      <ul>
+        <li>Deals each player a secret card set in private chat.</li>
+        <li>Runs timed phases for revealing, discussion, voting and special abilities.</li>
+        <li>Saves game state to SQLite.</li>
+      </ul>
+    </div>
+  </article>
+</div></section>
+
+<section class="band skills" id="skills"><div class="in">
+  <h2>What I work with</h2>
+  <dl>
+    <div><dt>Web</dt><dd>Django, Django REST Framework, JWT, django-allauth</dd></div>
+    <div><dt>Bots</dt><dd>aiogram 3, FSM dialogs, inline keyboards, middleware</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, SQLite, Django ORM, SQLAlchemy, Alembic</dd></div>
+    <div><dt>Tools</dt><dd>Git, Docker Compose, pytest, Claude Code</dd></div>
+  </dl>
+</div></section>
+
+<footer class="band end" id="contact"><div class="in">
+  <h2>Contact</h2>
+  <p>I'm looking for a junior backend position or internship.</p>
+  <div class="go"><a class="btn" href="https://t.me/itsbwayne">Telegram: @itsbwayne</a><a class="btn alt" href="mailto:javohirrahmatillayevv@gmail.com">javohirrahmatillayevv@gmail.com</a><a class="btn alt" href="https://github.com/Javohirrahmatillayev">GitHub</a></div>
+</div></footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const steps = ['ordered', 'in cargo', 'shipped', 'arrived', 'delivered', 'paid'];
+  let at = 1;
+  const round = (n, d) => Math.round((n + Number.EPSILON) * 10 ** d) / 10 ** d;
+  const som = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
+  // Same formula as services/calc.py in the bot (local postage left out here).
+  const calc = () => {
+    const v = id => Math.max(0, parseFloat($(id).value) || 0);
+    const cost = round(v('price') * v('qty') * v('rate') + round(v('kg') * v('cargo'), 2), 2);
+    const sell = v('sell'), has = $('sell').value !== '';
+    $('cost').textContent = som(cost);
+    $('profit').textContent = has ? som(sell - cost) : 'not set';
+    $('margin').textContent = has && sell ? round((sell - cost) / sell * 100, 2) + '%' : 'not set';
+  };
+  const flow = () => {
+    $('flow').innerHTML = steps.map((s, i) =>
+      `<button type="button" id="step${i}" class="${i <= at ? 'on' : ''}" aria-pressed="${i === at}">${s}</button>`).join('');
+  };
+  $('form').addEventListener('input', calc);
+  $('flow').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    at = +b.id.slice(4); flow(); $('step' + at).focus();
+  });
+  $('track').addEventListener('click', () => {
+    const moved = at < 2; if (moved) at = 2; flow();
+    $('note').textContent = moved ? 'Tracking added: the order is now shipped.' : `Tracking added: the order stays at ${steps[at]}.`;
+  });
+  calc(); flow();
+}
+</script>
+</body>
+</html>
